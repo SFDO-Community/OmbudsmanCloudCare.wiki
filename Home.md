@@ -3,11 +3,11 @@ Welcome to the OmbudsmanCloudCare wiki!
 **Links to documentation:**
 
 
-[Installation Guide](https://occadminhandbook.bit.ai/docs/U9SWWqTu2HQ5lvy4)
+[Installation Guide](https://ombudcare.com/installationguide)
 
-[Getting Started Guide (for new users)](https://occadminhandbook.bit.ai/docs/zv0wSuubp84Vnzsq)
+[Getting Started Guide (for new users)](https://ombudcare.com/gettingstarted)
 
-[FAQ](https://occadminhandbook.bit.ai/docs/Gn1Ljg0ko6W7ycjk)
+[FAQ]( https://ombudcare.com/faq)
 
 [White Paper](https://drive.google.com/file/d/1pGijOb768Fyoq0VY_9ktrWdvSvP-Wbi1/view)
 
